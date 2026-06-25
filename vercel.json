@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/sprout", "destination": "/sprout/index.html" },
+    { "source": "/test", "destination": "/test/index.html" },
+    { "source": "/studio", "destination": "/studio/index.html" },
+    { "source": "/doctors", "destination": "/doctors/index.html" },
+    { "source": "/ballot", "destination": "/ballot/index.html" },
+    { "source": "/expense", "destination": "/expense/index.html" },
+    { "source": "/SAVE", "destination": "/SAVE/index.html" },
+    { "source": "/", "destination": "/sprout/index.html" }
+  ]
+}
